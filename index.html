@@ -4,8 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Priyanka's New Year Gift 2027</title>
+<title>Danny's New Year Gift 2027</title>
 
 <style>
 * {
@@ -16,595 +15,682 @@
 
 body {
     min-height: 100vh;
+    font-family: Arial, sans-serif;
     color: white;
-    font-family: Georgia, serif;
+    text-align: center;
     background:
-        radial-gradient(circle at top, #77205e, transparent 45%),
-        linear-gradient(135deg,#100024,#290039,#520044);
+        radial-gradient(circle at top, #57206d, transparent 55%),
+        linear-gradient(135deg, #160c30, #310d48, #110d29);
     overflow-x: hidden;
+}
+
+button, input, textarea, select {
+    font: inherit;
 }
 
 button {
     cursor: pointer;
-    border: 0;
-    padding: 13px 22px;
+    border: none;
+}
+
+.container {
+    width: min(94%, 650px);
+    margin: auto;
+    padding: 25px 10px 50px;
+}
+
+.brand {
+    color: #ffd978;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 12px 0 20px;
+}
+
+.music-btn {
+    background: #f4c85b;
+    color: #28113d;
+    padding: 11px 19px;
     border-radius: 30px;
     font-weight: bold;
-    font-size: 15px;
-    color: #34002e;
-    background: linear-gradient(120deg,#ffe49b,#ffb3d5);
-    transition: .3s;
+    margin-bottom: 25px;
 }
 
-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 20px #ffb3d555;
+.hero {
+    border: 1px solid #e9bf69;
+    border-radius: 25px;
+    padding: 30px 18px;
+    background: linear-gradient(145deg,
+        rgba(125,42,130,.6),
+        rgba(28,12,55,.9));
+    box-shadow: 0 0 35px #e9a7ff35;
 }
 
-.page {
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 25px 15px;
-}
-
-.main-card {
-    width: 100%;
-    max-width: 560px;
-    padding: 28px 20px;
-    text-align: center;
-    border: 1px solid #ffdcaa80;
-    border-radius: 28px;
-    background: linear-gradient(145deg,#4b124d,#21002f);
-    box-shadow: 0 20px 70px #0009;
-    position: relative;
-    overflow: hidden;
-}
-
-.top-label {
-    color: #ffe2a3;
-    letter-spacing: 4px;
+.eyebrow {
+    color: #ffd978;
+    letter-spacing: 3px;
     font-size: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 h1 {
-    font-size: clamp(34px,9vw,55px);
-    line-height: 1.15;
-    color: #ffe4a5;
-    text-shadow: 0 0 20px #ffc65c66;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 8vw, 58px);
+    color: #ffe49b;
+    text-shadow: 0 0 18px #ffbd4d80;
 }
 
 .year {
-    font-size: clamp(65px,16vw,100px);
+    font-size: 65px;
+    color: #fff;
     font-weight: bold;
-    color: #ffd166;
-    margin: 8px 0;
-    text-shadow: 0 5px 25px #ffbb4455;
+    margin: 3px 0 15px;
 }
 
-.subtitle {
-    color: #f9cce9;
+.message {
     line-height: 1.7;
-    font-size: 16px;
-    margin: 12px 0 22px;
+    color: #f6e9ff;
+    margin: 10px auto;
+    max-width: 480px;
 }
 
-.decor {
-    font-size: 28px;
-    letter-spacing: 8px;
-    margin: 12px 0;
+.countdown {
+    margin: 25px auto;
 }
 
-.card-border {
-    border: 1px solid #ffdcaa70;
-    border-radius: 20px;
-    padding: 20px 12px;
-    margin: 12px 0;
+.countdown h3 {
+    color: #ffdc87;
+    margin-bottom: 15px;
 }
 
-.card-actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+.timer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     gap: 8px;
-    margin-top: 20px;
 }
 
-.secondary {
-    background: white;
+.time-box {
+    background: #ffffff12;
+    border: 1px solid #eac36b70;
+    padding: 12px 4px;
+    border-radius: 12px;
+}
+
+.time-box strong {
+    display: block;
+    font-size: 25px;
+    color: #ffe18d;
+}
+
+.time-box span {
+    font-size: 11px;
+    color: #eadcf5;
+}
+
+.action-btn {
+    padding: 14px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin: 7px 4px;
+    color: #291039;
+    background: linear-gradient(135deg, #ffe9a1, #e9a93e);
+    box-shadow: 0 5px 18px #e7a83d40;
+}
+
+.secondary-btn {
+    background: #ffffff18;
+    color: white;
+    border: 1px solid #e7c36b;
+}
+
+.receiver {
+    display: none;
+}
+
+.receiver h2 {
+    font-family: Georgia, serif;
+    color: #ffe49b;
+    margin: 20px 0 10px;
+}
+
+.receiver-name {
+    color: #ffdf86;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 10px;
+}
+
+/* Gift box */
+
+.gift-area {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 900px;
+    margin: 15px auto;
+}
+
+.gift {
+    position: relative;
+    width: 175px;
+    height: 145px;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    animation: giftFloat 2.5s ease-in-out infinite;
+}
+
+.gift-body {
+    position: absolute;
+    width: 175px;
+    height: 120px;
+    bottom: 0;
+    left: 0;
+    border-radius: 8px 8px 17px 17px;
+    background: linear-gradient(90deg,#a90032,#f52e59,#b90035);
+    box-shadow: 0 17px 25px #0006;
+    overflow: hidden;
+}
+
+.gift-body::before {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 100%;
+    background: linear-gradient(90deg,#d9a23b,#ffe8a0,#bd791b);
+    left: 70px;
+}
+
+.gift-lid {
+    position: absolute;
+    z-index: 3;
+    top: 22px;
+    left: -10px;
+    width: 195px;
+    height: 38px;
+    border-radius: 8px;
+    background: linear-gradient(#ff4770,#ad0036);
+    box-shadow: 0 5px 12px #0005;
+    transform-origin: 15% 100%;
+    transition: transform 1s ease;
+}
+
+.gift-lid::before {
+    content: "";
+    position: absolute;
+    left: 80px;
+    height: 38px;
+    width: 35px;
+    background: linear-gradient(90deg,#d9a23b,#ffe8a0,#bd791b);
+}
+
+.bow {
+    position: absolute;
+    z-index: 5;
+    top: -10px;
+    left: 70px;
+    width: 35px;
+    height: 28px;
+}
+
+.bow::before, .bow::after {
+    content: "";
+    position: absolute;
+    width: 35px;
+    height: 25px;
+    border: 8px solid #ffdb77;
+    border-radius: 50% 50% 10% 50%;
+}
+
+.bow::before {
+    left: -22px;
+    transform: rotate(25deg);
+}
+
+.bow::after {
+    left: 12px;
+    transform: rotate(65deg);
+}
+
+.gift.opened {
+    animation: none;
+}
+
+.gift.opened .gift-lid {
+    transform: translate(-35px,-115px) rotate(-35deg);
+}
+
+.gift.opened .bow {
+    transform: translateY(-100px) rotate(-30deg);
+    transition: 1s ease;
+}
+
+@keyframes giftFloat {
+    0%,100% { transform: translateY(0) rotate(-1deg); }
+    50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+/* Card */
+
+.card-stage {
+    position: absolute;
+    z-index: 2;
+    width: min(88vw, 350px);
+    height: 225px;
+    left: 50%;
+    bottom: 30px;
+    transform: translate(-50%,40px) scale(.2);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card-stage.show {
+    animation: cardRise 1.4s .5s forwards;
+}
+
+@keyframes cardRise {
+    0% {
+        opacity: 0;
+        transform: translate(-50%,40px) scale(.2);
+    }
+    65% {
+        opacity: 1;
+        transform: translate(-50%,-100px) scale(1.05);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(-50%,-85px) scale(1);
+    }
+}
+
+.greeting-card {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.card-inside {
+    position: absolute;
+    inset: 0;
+    border-radius: 13px;
+    padding: 22px 14px;
+    color: #541b48;
+    background: linear-gradient(135deg,#fff4d1,#f8d7ec);
+    box-shadow: 0 10px 35px #0008;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card-inside h2 {
+    font-family: Georgia,serif;
+    color: #a52158;
+    font-size: 27px;
+}
+
+.card-inside .card-year {
+    font-size: 35px;
+    color: #c58a28;
+    font-weight: bold;
+    margin: 3px;
+}
+
+.card-inside p {
+    line-height: 1.5;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.card-cover {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    border: 2px solid #ffdf92;
+    border-radius: 13px;
+    background: linear-gradient(145deg,#a90042,#e73569);
+    color: #ffe8a0;
+    transform-origin: left center;
+    transition: transform 1.5s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+.card-cover .cover-icon {
+    font-size: 40px;
+}
+
+.card-cover h2 {
+    font-family: Georgia,serif;
+    font-size: 25px;
+    margin: 8px;
+}
+
+.card-cover span {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.card-stage.card-open .card-cover {
+    transform: rotateY(-160deg);
+}
+
+/* Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 20;
+    background: #090514dc;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: linear-gradient(145deg,#421b54,#1e1237);
+    border: 1px solid #eac36b;
+    border-radius: 20px;
+    padding: 25px;
+    width: min(100%,420px);
+    text-align: left;
+    box-shadow: 0 0 35px #e3b65c40;
+}
+
+.modal-content h2 {
+    color: #ffe49b;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.modal-content p {
+    text-align: center;
+    color: #eadcf5;
+    margin-bottom: 18px;
+}
+
+.modal-content label {
+    display: block;
+    margin: 12px 0 5px;
+    color: #ffe5a1;
+    font-size: 13px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 9px;
+    border: 1px solid #b78aaf;
+    background: #ffffff12;
+    color: white;
+    outline: none;
+}
+
+.modal-content select option {
+    color: #222;
+}
+
+.modal-content textarea {
+    resize: vertical;
+    min-height: 65px;
+}
+
+.modal-buttons {
+    text-align: center;
+    margin-top: 15px;
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #c9b5d6;
+}
+
+#celebration {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.particle {
+    position: absolute;
+    top: -20px;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(800deg);
+        opacity: 0;
+    }
 }
 
 .hidden {
     display: none !important;
 }
 
-.footer {
-    color: #eac6dc;
-    font-family: Arial,sans-serif;
-    font-size: 12px;
-    margin-top: 25px;
+@media(max-width:400px) {
+    .gift-area { height: 280px; }
+    .timer { gap: 5px; }
+    .time-box strong { font-size: 21px; }
 }
-
-/* COUNTDOWN */
-
-.countdown-heading {
-    color: #ffe4a5;
-    font-size: 18px;
-    margin: 25px 0 15px;
-}
-
-.countdown {
-    display: grid;
-    grid-template-columns: repeat(4,1fr);
-    gap: 8px;
-    margin: 15px 0;
-}
-
-.time-box {
-    padding: 14px 4px;
-    border: 1px solid #ffd16688;
-    border-radius: 12px;
-    background: #ffffff12;
-}
-
-.time-box strong {
-    display: block;
-    font-family: Arial,sans-serif;
-    font-size: clamp(22px,6vw,32px);
-    color: #ffd166;
-}
-
-.time-box span {
-    font-family: Arial,sans-serif;
-    font-size: 11px;
-    color: #f8cce6;
-    display: block;
-    margin-top: 5px;
-}
-
-.countdown-ended {
-    color: #ffd166;
-    font-size: 22px;
-    font-weight: bold;
-    line-height: 1.5;
-    animation: glow 1.5s infinite alternate;
-}
-
-@keyframes glow {
-    from {text-shadow: 0 0 5px #ffd166;}
-    to {text-shadow: 0 0 25px #ffd166, 0 0 40px #ff4b9a;}
-}
-
-/* MUSIC BUTTON */
-
-.music-button {
-    position: fixed;
-    top: 12px;
-    right: 12px;
-    z-index: 20;
-    padding: 10px 15px;
-    font-size: 12px;
-}
-
-/* CUSTOMIZATION POPUP */
-
-.modal {
-    position: fixed;
-    inset: 0;
-    z-index: 50;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 18px;
-    background: #080012dd;
-}
-
-.modal.show {
-    display: flex;
-}
-
-.modal-box {
-    width: 100%;
-    max-width: 420px;
-    padding: 27px 20px;
-    border-radius: 22px;
-    background: linear-gradient(145deg,#57144e,#25002f);
-    border: 1px solid #ffd16688;
-    box-shadow: 0 20px 70px #0009;
-    text-align: center;
-}
-
-.modal-box h2 {
-    color: #ffd166;
-    margin-bottom: 10px;
-}
-
-.modal-box input,
-.modal-box textarea,
-.modal-box select {
-    width: 100%;
-    margin-top: 12px;
-    padding: 13px;
-    border: none;
-    border-radius: 10px;
-    font-size: 15px;
-    font-family: Arial,sans-serif;
-}
-
-.modal-box textarea {
-    min-height: 90px;
-    resize: vertical;
-}
-
-.modal-buttons {
-    margin-top: 15px;
-}
-
-/* GIFT BOX */
-
-.gift-area {
-    width: 180px;
-    height: 175px;
-    position: relative;
-    margin: 25px auto;
-    cursor: pointer;
-}
-
-.gift-base {
-    position: absolute;
-    width: 145px;
-    height: 100px;
-    bottom: 0;
-    left: 17px;
-    background: linear-gradient(90deg,#d81750,#ff477e);
-    border: 3px solid #ffd166;
-    border-radius: 8px;
-}
-
-.gift-base::after {
-    content: "";
-    position: absolute;
-    width: 25px;
-    height: 100%;
-    left: 57px;
-    background: #ffd166;
-}
-
-.gift-lid {
-    position: absolute;
-    width: 165px;
-    height: 32px;
-    bottom: 95px;
-    left: 7px;
-    background: #ff477e;
-    border: 3px solid #ffd166;
-    border-radius: 8px;
-    z-index: 2;
-    transition: .8s;
-}
-
-.gift-bow {
-    position: absolute;
-    bottom: 125px;
-    left: 68px;
-    width: 45px;
-    height: 25px;
-    border: 7px solid #ffd166;
-    border-radius: 50%;
-    z-index: 3;
-    transition: .8s;
-}
-
-.gift-area.opened .gift-lid {
-    transform: translate(-20px,-85px) rotate(-25deg);
-}
-
-.gift-area.opened .gift-bow {
-    transform: translate(-20px,-85px) rotate(-25deg);
-}
-
-.receiver-name {
-    font-size: 32px;
-    color: #ffd166;
-    overflow-wrap: anywhere;
-    margin: 15px 0;
-}
-
-.wish-box {
-    padding: 22px;
-    margin-top: 20px;
-    border-radius: 15px;
-    background: #ffffff14;
-    border: 1px solid #ffd16655;
-    line-height: 1.8;
-    animation: appear .8s ease;
-}
-
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* FIREWORKS */
-
-.firework {
-    position: fixed;
-    z-index: 100;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #ffd166;
-    pointer-events: none;
-    animation: burst 1.3s ease-out forwards;
-}
-
-@keyframes burst {
-    to {
-        transform: scale(15);
-        opacity: 0;
-    }
-}
-
-.small-text {
-    color: #f4c8e5;
-    font-size: 13px;
-    margin-top: 12px;
-    font-family: Arial,sans-serif;
-}
-
 </style>
 </head>
 
 <body>
 
-<audio id="music" preload="auto">
-    <source src="./Happy New Year 2027.mp3" type="audio/mpeg">
+<div id="celebration"></div>
+
+<audio id="music" preload="auto" loop>
+    <source src="./Happy%20New%20Year%202027.mp3" type="audio/mpeg">
 </audio>
 
-<button class="music-button" id="musicButton" onclick="toggleMusic()">
-    🔊 Music ON
-</button>
+<div class="container">
 
-<div class="page">
+    <div class="brand">🎁 Priyanka's New Year Gift 2027</div>
 
-<main class="main-card">
-
-    <div class="top-label">
-        ✦ A SPECIAL NEW YEAR SURPRISE ✦
-    </div>
+    <button class="music-btn" id="musicButton" onclick="toggleMusic()">
+        🔊 Music ON
+    </button>
 
     <!-- HOME SCREEN -->
 
     <section id="homeScreen">
 
-        <div class="decor">✨ 🎆 ✨</div>
+        <div class="hero">
+            <div class="eyebrow">✦ A SPECIAL NEW YEAR SURPRISE ✦</div>
 
-        <h1>Happy New Year</h1>
+            <div style="font-size:35px">✨ 🎆 ✨</div>
 
-        <div class="year">2027</div>
+            <h1>Happy New Year</h1>
+            <div class="year">2027</div>
 
-        <div class="card-border">
-
-            <p class="subtitle">
+            <p class="message">
                 A new year, a new beginning, and endless reasons to smile.
                 May your 2027 be filled with love, happiness and success.
             </p>
 
-            <div class="decor">🎁 💖 🎁</div>
+            <div style="font-size:30px;margin:15px">🎁 💖 🎁</div>
 
-            <p style="color:#ffe3a8">
-                A little surprise is waiting for you!
-            </p>
+            <p class="message">A little surprise is waiting for someone special!</p>
 
-        </div>
-
-        <!-- COUNTDOWN ON HOME PAGE -->
-
-        <h2 class="countdown-heading" id="homeCountdownTitle">
-            ⏳ Countdown to New Year 2027
-        </h2>
-
-        <div class="countdown" id="homeCountdown">
-
-            <div class="time-box">
-                <strong id="homeDays">00</strong>
-                <span>Days</span>
+            <div class="countdown">
+                <h3>⏳ Countdown to New Year 2027</h3>
+                <div class="timer" id="homeTimer"></div>
             </div>
 
-            <div class="time-box">
-                <strong id="homeHours">00</strong>
-                <span>Hours</span>
-            </div>
-
-            <div class="time-box">
-                <strong id="homeMinutes">00</strong>
-                <span>Minutes</span>
-            </div>
-
-            <div class="time-box">
-                <strong id="homeSeconds">00</strong>
-                <span>Seconds</span>
-            </div>
-
-        </div>
-
-        <div id="homeCountdownEnded" class="countdown-ended hidden">
-            🎉 HAPPY NEW YEAR 2027! 🎉
-        </div>
-
-        <div class="card-actions">
-
-            <button onclick="showCreatePopup()">
+            <button class="action-btn" onclick="showCreatePopup()">
                 💌 Personalize Your Card
             </button>
 
-            <button class="secondary" onclick="shareWebsite()">
+            <button class="action-btn secondary-btn" onclick="shareWebsite()">
                 📲 Share This Card
             </button>
-
         </div>
 
-        <p class="small-text">
-            Create a greeting and forward happiness to everyone!
-        </p>
+        <p class="message">Create a greeting and forward happiness to everyone!</p>
 
     </section>
 
     <!-- RECEIVER SCREEN -->
 
-    <section id="receiverScreen" class="hidden">
+    <section id="receiverScreen" class="receiver">
 
-        <div class="decor">✨ 🎆 ✨</div>
+        <div class="hero">
 
-        <h1 id="receiverTitle">Happy New Year</h1>
+            <div class="eyebrow">✨ 🎆 A SPECIAL NEW YEAR GIFT 🎆 ✨</div>
 
-        <div class="year">2027</div>
+            <h1>Happy New Year</h1>
+            <div class="year">2027</div>
 
-        <p class="subtitle" id="receiverIntro">
-            A special New Year gift has arrived for you!
-        </p>
-
-        <div class="card-border">
-
-            <p style="color:#ffe2a3">THIS GIFT IS FOR</p>
+            <p class="message" id="receiverIntro">
+                A special New Year gift has arrived for you!
+            </p>
 
             <div class="receiver-name" id="receiverName"></div>
 
-            <p class="small-text" id="tapText">
+            <p class="message" id="giftInstruction">
                 Tap the gift box to open your surprise!
             </p>
 
-            <div class="gift-area" id="giftArea" onclick="openGift()">
+            <div class="gift-area">
 
-                <div class="gift-bow"></div>
-                <div class="gift-lid"></div>
-                <div class="gift-base"></div>
+                <div class="gift" id="gift" onclick="openGift()">
+
+                    <div class="gift-lid"></div>
+                    <div class="bow"></div>
+                    <div class="gift-body"></div>
+
+                </div>
+
+                <div class="card-stage" id="cardStage">
+
+                    <div class="greeting-card">
+
+                        <div class="card-inside">
+
+                            <h2 id="cardTitle">Happy New Year</h2>
+                            <div class="card-year">2027</div>
+
+                            <p id="cardMessage">
+                                May your year be filled with love and happiness!
+                            </p>
+
+                            <p id="cardFrom"></p>
+
+                        </div>
+
+                        <div class="card-cover" id="cardCover"
+                             onclick="openGreetingCard()">
+
+                            <div class="cover-icon">💌</div>
+                            <h2>Special Wishes</h2>
+                            <span>FOR YOU WITH LOVE</span>
+                            <p style="margin-top:12px;font-size:12px">
+                                Tap to open your card
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
-            <div class="wish-box hidden" id="wishBox">
+            <div id="specialWish" class="hidden">
 
-                <h2 id="wishHeading">
-                    ✨ A Special Wish For You ✨
-                </h2>
+                <h2>✨ A Special Wish For You ✨</h2>
 
-                <p id="wishText" style="margin-top:15px"></p>
+                <p class="message" id="finalWish"></p>
 
-                <p id="senderText"
-                   style="margin-top:20px;color:#ffd166;font-weight:bold">
-                </p>
+                <p class="message" id="finalFrom"></p>
 
             </div>
 
-        </div>
-
-        <!-- COUNTDOWN ON RECEIVER PAGE -->
-
-        <h2 class="countdown-heading" id="receiverCountdownTitle">
-            ⏳ Countdown to New Year 2027
-        </h2>
-
-        <div class="countdown" id="receiverCountdown">
-
-            <div class="time-box">
-                <strong id="receiverDays">00</strong>
-                <span>Days</span>
+            <div class="countdown">
+                <h3>⏳ Countdown to New Year 2027</h3>
+                <div class="timer" id="receiverTimer"></div>
             </div>
 
-            <div class="time-box">
-                <strong id="receiverHours">00</strong>
-                <span>Hours</span>
-            </div>
-
-            <div class="time-box">
-                <strong id="receiverMinutes">00</strong>
-                <span>Minutes</span>
-            </div>
-
-            <div class="time-box">
-                <strong id="receiverSeconds">00</strong>
-                <span>Seconds</span>
-            </div>
-
-        </div>
-
-        <div id="receiverCountdownEnded" class="countdown-ended hidden">
-            🎉 HAPPY NEW YEAR 2027! 🎉
-        </div>
-
-        <div class="card-actions">
-
-            <button onclick="showCreatePopup()">
+            <button class="action-btn" onclick="showCreatePopup()">
                 💌 Forward / Create Your Greeting
             </button>
 
-            <button class="secondary" onclick="shareCurrentCard()">
+            <button class="action-btn secondary-btn" onclick="shareCurrentCard()">
                 📲 Share This Greeting
             </button>
 
         </div>
 
-        <p class="small-text">
+        <p class="message">
             Spread happiness. Forward this surprise to your loved ones!
         </p>
 
     </section>
 
-    <div class="footer">
-        Made with ❤️ | Priyanka's New Year Gift 2027
-    </div>
+    <footer>
+        Made with ❤️ | Danny's New Year Gift 2027
+    </footer>
 
-</main>
 </div>
 
 <!-- PERSONALIZATION POPUP -->
 
 <div class="modal" id="createModal">
 
-    <div class="modal-box">
+    <div class="modal-content">
 
         <h2>💌 Personalize Your Greeting</h2>
 
-        <p class="small-text">
-            Create a special greeting for someone you love.
-        </p>
+        <p>Create a special greeting for someone you love.</p>
 
-        <select id="language">
-            <option value="en">English</option>
-            <option value="hi">हिंदी</option>
-        </select>
+        <form id="greetingForm">
 
-        <input id="sender"
-               placeholder="Your Name (Sender)"
-               maxlength="60">
+            <label for="sender">Your Name</label>
+            <input id="sender" maxlength="50" required
+                   placeholder="Enter your name">
 
-        <input id="receiver"
-               placeholder="Receiver's Name"
-               maxlength="60">
+            <label for="receiver">Receiver's Name</label>
+            <input id="receiver" maxlength="50" required
+                   placeholder="Enter receiver's name">
 
-        <textarea id="customWish"
-            placeholder="Write your personal wish (optional)"
-            maxlength="500"></textarea>
+            <label for="language">Choose Language</label>
+            <select id="language">
+                <option value="en">English</option>
+                <option value="hi">हिंदी</option>
+            </select>
 
-        <div class="modal-buttons">
+            <label for="wish">Your Special Wish (Optional)</label>
+            <textarea id="wish" maxlength="300"
+                placeholder="Write your special message..."></textarea>
 
-            <button onclick="createGreeting()">
-                🎁 Create & Share
-            </button>
+            <div class="modal-buttons">
 
-            <button class="secondary" onclick="closePopup()">
-                Cancel
-            </button>
+                <button type="submit" class="action-btn">
+                    🎁 Create & Share
+                </button>
 
-        </div>
+                <button type="button"
+                    class="action-btn secondary-btn"
+                    onclick="closePopup()">
+                    Cancel
+                </button>
+
+            </div>
+
+        </form>
 
     </div>
 
@@ -612,396 +698,306 @@ h1 {
 
 <script>
 
-const audio = document.getElementById("music");
-const musicButton = document.getElementById("musicButton");
+const music = document.getElementById("music");
 
-let giftOpened = false;
-let musicEnabled = false;
-
-/*
-  NEW YEAR TARGET
-  January 1, 2027, 00:00:00
-  Uses visitor's local device time.
-*/
-
-const newYearDate = new Date(2027, 0, 1, 0, 0, 0).getTime();
+let opened = false;
+let currentGreeting = null;
 
 const translations = {
-
     en: {
-        title: "Happy New Year",
         intro: "A special New Year gift has arrived for you!",
-        tap: "Tap the gift box to open your surprise!",
-        heading: "✨ A Special Wish For You ✨",
-        defaultWish: "May your life be filled with happiness, success, love and beautiful moments. Wishing you an amazing New Year 2027!",
-        from: "With love and best wishes from",
-        musicOn: "🔊 Music ON",
-        musicOff: "🔇 Music OFF"
+        instruction: "Tap the gift box to open your surprise!",
+        title: "Happy New Year",
+        defaultWish: "May your 2027 be filled with love, happiness, success and beautiful memories. Keep smiling!",
+        from: "With love,",
+        finalTitle: "✨ A Special Wish For You ✨"
     },
-
     hi: {
-        title: "नव वर्ष 2027 की शुभकामनाएँ",
         intro: "आपके लिए नए साल का एक खास तोहफा आया है!",
-        tap: "अपना सरप्राइज खोलने के लिए गिफ्ट बॉक्स पर क्लिक करें!",
-        heading: "✨ आपके लिए खास शुभकामना ✨",
-        defaultWish: "आपका जीवन खुशियों, सफलता, प्यार और खूबसूरत पलों से भरा रहे। आपको नव वर्ष 2027 की हार्दिक शुभकामनाएँ!",
-        from: "प्यार और शुभकामनाओं के साथ",
-        musicOn: "🔊 म्यूजिक ON",
-        musicOff: "🔇 म्यूजिक OFF"
+        instruction: "अपना सरप्राइज खोलने के लिए गिफ्ट बॉक्स पर क्लिक करें!",
+        title: "नव वर्ष की शुभकामनाएँ",
+        defaultWish: "आपका 2027 प्यार, खुशियों, सफलता और खूबसूरत यादों से भरा रहे। हमेशा मुस्कुराते रहिए!",
+        from: "ढेर सारे प्यार के साथ,",
+        finalTitle: "✨ आपके लिए एक खास शुभकामना ✨"
     }
-
 };
 
-/* COUNTDOWN FUNCTION */
+function playMusic() {
+    music.play().then(() => {
+        updateMusicButton();
+    }).catch(() => {
+        updateMusicButton();
+    });
+}
+
+function toggleMusic() {
+    if (music.paused) {
+        playMusic();
+    } else {
+        music.pause();
+        updateMusicButton();
+    }
+}
+
+function updateMusicButton() {
+    const button = document.getElementById("musicButton");
+
+    button.textContent = music.paused
+        ? "🔇 Music OFF - Tap to Play"
+        : "🔊 Music ON - Tap to Pause";
+}
+
+// Try autoplay when the page opens.
+// Browsers may require the receiver to tap the Music button.
+window.addEventListener("load", () => {
+    playMusic();
+});
 
 function updateCountdown() {
 
+    const target = new Date(2027, 0, 1, 0, 0, 0).getTime();
     const now = Date.now();
 
-    let difference = newYearDate - now;
+    let difference = target - now;
 
-    const isFinished = difference <= 0;
+    if (difference <= 0) {
 
-    if(isFinished) {
         difference = 0;
-    }
-
-    const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-
-    const hours = Math.floor(
-        (difference % (1000 * 60 * 60 * 24)) /
-        (1000 * 60 * 60)
-    );
-
-    const minutes = Math.floor(
-        (difference % (1000 * 60 * 60)) /
-        (1000 * 60)
-    );
-
-    const seconds = Math.floor(
-        (difference % (1000 * 60)) / 1000
-    );
-
-    const values = {
-        homeDays: days,
-        homeHours: hours,
-        homeMinutes: minutes,
-        homeSeconds: seconds,
-
-        receiverDays: days,
-        receiverHours: hours,
-        receiverMinutes: minutes,
-        receiverSeconds: seconds
-    };
-
-    for(const id in values) {
-
-        const element = document.getElementById(id);
-
-        if(element) {
-            element.innerText = String(values[id]).padStart(2,"0");
-        }
 
     }
 
-    if(isFinished) {
+    const days = Math.floor(difference / 86400000);
+    const hours = Math.floor((difference % 86400000) / 3600000);
+    const minutes = Math.floor((difference % 3600000) / 60000);
+    const seconds = Math.floor((difference % 60000) / 1000);
 
-        document.getElementById("homeCountdown").classList.add("hidden");
-        document.getElementById("receiverCountdown").classList.add("hidden");
+    const values = [
+        [days, "Days"],
+        [hours, "Hours"],
+        [minutes, "Minutes"],
+        [seconds, "Seconds"]
+    ];
 
-        document.getElementById("homeCountdownTitle").classList.add("hidden");
-        document.getElementById("receiverCountdownTitle").classList.add("hidden");
+    const html = values.map(item => `
+        <div class="time-box">
+            <strong>${String(item[0]).padStart(2,"0")}</strong>
+            <span>${item[1]}</span>
+        </div>
+    `).join("");
 
-        document.getElementById("homeCountdownEnded").classList.remove("hidden");
-        document.getElementById("receiverCountdownEnded").classList.remove("hidden");
+    document.getElementById("homeTimer").innerHTML = html;
+    document.getElementById("receiverTimer").innerHTML = html;
 
+    if (difference === 0) {
+        document.querySelectorAll(".countdown h3").forEach(el => {
+            el.textContent = "🎉 HAPPY NEW YEAR 2027! 🎉";
+        });
     }
-
 }
 
-/* UPDATE COUNTDOWN EVERY SECOND */
-
 updateCountdown();
-
-setInterval(updateCountdown,1000);
-
-
-/* POPUP */
+setInterval(updateCountdown, 1000);
 
 function showCreatePopup() {
-
-    document.getElementById("createModal").classList.add("show");
-
+    document.getElementById("createModal").style.display = "flex";
 }
 
 function closePopup() {
-
-    document.getElementById("createModal").classList.remove("show");
-
+    document.getElementById("createModal").style.display = "none";
 }
 
+document.getElementById("greetingForm").addEventListener("submit", function(e) {
 
-/* CREATE PERSONALIZED GREETING */
-
-async function createGreeting() {
+    e.preventDefault();
 
     const sender = document.getElementById("sender").value.trim();
-
     const receiver = document.getElementById("receiver").value.trim();
+    const language = document.getElementById("language").value;
+    const wish = document.getElementById("wish").value.trim();
 
-    const wish = document.getElementById("customWish").value.trim();
+    if (!sender || !receiver) return;
 
-    const lang = document.getElementById("language").value;
+    const url = new URL(window.location.href);
 
-    if(!sender || !receiver) {
+    url.search = "";
 
-        alert("Please enter both names.");
+    url.searchParams.set("from", sender);
+    url.searchParams.set("to", receiver);
+    url.searchParams.set("lang", language);
 
-        return;
-
-    }
-
-    const params = new URLSearchParams();
-
-    params.set("from",sender);
-    params.set("to",receiver);
-    params.set("lang",lang);
-
-    if(wish) {
-        params.set("wish",wish);
-    }
-
-    const url =
-        location.origin +
-        location.pathname +
-        "?" +
-        params.toString();
-
-    if(location.protocol === "file:") {
-
-        alert("Please publish your website online before sharing personalized cards.");
-
-        return;
-
+    if (wish) {
+        url.searchParams.set("wish", wish);
     }
 
     closePopup();
 
-    await copyLink(url);
+    shareLink(url.toString());
 
-    alert("Your personalized greeting is ready! Share the copied link with your friend.");
+});
 
+function shareLink(link) {
+
+    if (navigator.share) {
+
+        navigator.share({
+            title: "Danny's New Year Gift 2027",
+            text: "I have created a special New Year surprise for you! 🎁",
+            url: link
+        }).catch(() => {});
+
+    } else if (navigator.clipboard && window.isSecureContext) {
+
+        navigator.clipboard.writeText(link).then(() => {
+            alert("Greeting link copied! Share it with your loved ones ❤️");
+        }).catch(() => {
+            prompt("Copy your greeting link:", link);
+        });
+
+    } else {
+
+        prompt("Copy your greeting link:", link);
+
+    }
 }
 
+function shareWebsite() {
+    shareLink(window.location.origin + window.location.pathname);
+}
 
-/* LOAD RECEIVER CARD */
+function shareCurrentCard() {
+    shareLink(window.location.href);
+}
 
 function loadReceiverCard() {
 
-    const params = new URLSearchParams(location.search);
+    const params = new URLSearchParams(window.location.search);
 
-    const sender = params.get("from") || "Your Friend";
+    const sender = params.get("from");
+    const receiver = params.get("to");
 
-    const receiver = params.get("to") || "Friend";
+    if (!sender || !receiver) return;
 
-    const lang = params.get("lang") === "hi" ? "hi" : "en";
-
+    const language = params.get("lang") === "hi" ? "hi" : "en";
     const wish = params.get("wish") || "";
 
-    const t = translations[lang];
+    currentGreeting = {
+        sender,
+        receiver,
+        language,
+        wish
+    };
 
-    document.getElementById("homeScreen").classList.add("hidden");
+    document.getElementById("homeScreen").style.display = "none";
+    document.getElementById("receiverScreen").style.display = "block";
 
-    document.getElementById("receiverScreen").classList.remove("hidden");
+    const t = translations[language];
 
-    document.getElementById("receiverTitle").innerText = t.title;
+    document.getElementById("receiverIntro").textContent = t.intro;
+    document.getElementById("giftInstruction").textContent = t.instruction;
+    document.getElementById("receiverName").textContent = receiver;
 
-    document.getElementById("receiverIntro").innerText = t.intro;
-
-    document.getElementById("tapText").innerText = t.tap;
-
-    document.getElementById("receiverName").innerText = receiver;
-
-    document.getElementById("wishHeading").innerText = t.heading;
-
-    document.getElementById("wishText").innerText =
+    document.getElementById("cardTitle").textContent = t.title;
+    document.getElementById("cardMessage").textContent =
         wish || t.defaultWish;
 
-    document.getElementById("senderText").innerText =
-        t.from + " " + sender + " ❤️";
+    document.getElementById("cardFrom").textContent =
+        t.from + " " + sender;
 
-    updateMusicButton();
+    document.getElementById("finalWish").textContent =
+        wish || t.defaultWish;
 
-    // Attempt autoplay when receiver opens card.
-    playMusic();
+    document.getElementById("finalFrom").textContent =
+        t.from + " " + sender;
 
-}
+    document.getElementById("specialWish").classList.add("hidden");
 
-
-/* MUSIC */
-
-function playMusic() {
-
-    audio.play().then(() => {
-
-        musicEnabled = true;
-
-        updateMusicButton();
-
-    }).catch(() => {
-
-        musicEnabled = false;
-
-        updateMusicButton();
-
-    });
+    document.documentElement.lang = language;
 
 }
-
-function toggleMusic() {
-
-    if(audio.paused) {
-
-        playMusic();
-
-    } else {
-
-        audio.pause();
-
-        musicEnabled = false;
-
-        updateMusicButton();
-
-    }
-
-}
-
-function updateMusicButton() {
-
-    const lang =
-        new URLSearchParams(location.search).get("lang") === "hi"
-        ? "hi"
-        : "en";
-
-    musicButton.innerText = musicEnabled
-        ? translations[lang].musicOff
-        : translations[lang].musicOn;
-
-}
-
-
-/* OPEN GIFT */
 
 function openGift() {
 
-    if(giftOpened) return;
+    if (opened) return;
 
-    giftOpened = true;
+    opened = true;
 
-    document.getElementById("giftArea").classList.add("opened");
+    const gift = document.getElementById("gift");
+    const card = document.getElementById("cardStage");
+
+    gift.classList.add("opened");
+
+    // Try playing the music when the receiver taps the gift.
+    playMusic();
 
     setTimeout(() => {
 
-        document.getElementById("wishBox").classList.remove("hidden");
+        card.classList.add("show");
 
         fireworks();
 
-    },700);
+    }, 650);
+
+    setTimeout(() => {
+
+        card.classList.add("card-open");
+
+        fireworks();
+
+    }, 2200);
+
+    setTimeout(() => {
+
+        document.getElementById("specialWish").classList.remove("hidden");
+
+        document.getElementById("giftInstruction").textContent =
+            "Your special greeting has been opened! ❤️";
+
+        fireworks();
+
+    }, 3800);
 
 }
 
+function openGreetingCard() {
 
-/* FIREWORKS */
+    document.getElementById("cardStage").classList.add("card-open");
+
+    document.getElementById("specialWish").classList.remove("hidden");
+
+    fireworks();
+
+}
 
 function fireworks() {
 
-    for(let i=0;i<40;i++) {
+    const area = document.getElementById("celebration");
 
-        setTimeout(() => {
+    const symbols = ["✨","🎉","💖","⭐","🎊","✦","🌟"];
 
-            const f = document.createElement("div");
+    for (let i = 0; i < 65; i++) {
 
-            f.className = "firework";
+        const particle = document.createElement("span");
 
-            f.style.left = Math.random()*100 + "vw";
+        particle.className = "particle";
 
-            f.style.top = Math.random()*80 + "vh";
+        particle.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
 
-            document.body.appendChild(f);
+        particle.style.left = Math.random() * 100 + "vw";
+        particle.style.fontSize = (12 + Math.random() * 20) + "px";
+        particle.style.animationDuration = (2 + Math.random() * 3) + "s";
+        particle.style.animationDelay = Math.random() * 0.7 + "s";
 
-            setTimeout(() => f.remove(),1400);
+        area.appendChild(particle);
 
-        },i*40);
-
-    }
-
-}
-
-
-/* SHARE */
-
-async function shareCurrentCard() {
-
-    const shareData = {
-
-        title: "Happy New Year 2027",
-
-        text: "I have a special New Year greeting for you!",
-
-        url: location.href
-
-    };
-
-    if(navigator.share) {
-
-        try {
-
-            await navigator.share(shareData);
-
-        } catch(error) {
-
-            // Sharing cancelled or unavailable.
-
-        }
-
-    } else {
-
-        await copyLink(location.href);
+        setTimeout(() => particle.remove(), 5500);
 
     }
 
 }
 
-async function shareWebsite() {
-
-    await shareCurrentCard();
-
-}
-
-async function copyLink(url) {
-
-    try {
-
-        await navigator.clipboard.writeText(url);
-
-    } catch(error) {
-
-        prompt("Copy your greeting link:",url);
-
-    }
-
-}
-
-
-/* CHECK RECEIVER URL */
-
-const params = new URLSearchParams(location.search);
-
-if(params.has("from") && params.has("to")) {
-
-    loadReceiverCard();
-
-}
+// Detect personalized receiver link
+loadReceiverCard();
 
 </script>
 
